@@ -1,0 +1,6 @@
+Welcome to the B2B-system-for-travel-agency wiki!
+[**B2B systems for travel agency**](https://www.leenticing.com/) can assist companies in reducing the burden of the process of corporate travel. It can save a significant amount of money by offering the best prices available for their corporate travel needs, be it hotels, flights and other travel options. However, not every travel software is made equal. Some excel in assisting your travel needs over other software.
+The appealing vision is to integrate all travel related services into one location. It's a complete system for managing travel for business or travellers and managers. Leenticing is a solid solution for business travel and is a great choice for a B2B system for travel agencies for business travel.
+But, with Leenticing, you pay a monthly fee for total users, not per-trip charge. Think about how this will fit in your budget before you make your choice. You want your plan to be cost-effective and not add more expense.
+Leenticing provides a more extensive collection of solutions for managing travel for corporate clients with an inventory that is competitive in the market.
+![](https://miro.medium.com/max/1400/1*0H63FSI6Vh8gjeN0OOLRvA.jpeg)
